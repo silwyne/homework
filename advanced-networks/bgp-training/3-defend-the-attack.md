@@ -11,4 +11,15 @@ router bgp 400
 neighbor 10.0.0.9 prefix-list FILTER-R3 in
 
 end
+
+clear ip bgp 10.0.0.9 soft in
 ```
+
+
+to check
+```
+show ip bgp
+show ip route
+```
+
+no longer route to 130.130.130.0/25 exits!
