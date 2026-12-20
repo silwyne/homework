@@ -371,7 +371,7 @@ Truth Masks) نیاز داریم.
 > R-CNN](https://arxiv.org/abs/1703.06870)\
 > شکل معماری و توضیحات شاخه‌های مختلف در مقاله آمده‌اند.
 
-![Mask R-CNN Architecture](https://www.researchgate.net/publication/347267552/figure/fig1/AS:1001496221081601@1615786714108/The-Structure-diagram-of-Mask-RCNN-algorithm.png)
+![Mask R-CNN Architecture](https://www.hnjournal.net/wp-content/uploads/2023/05/the-schematic-architecture-of-mask-r-cnn-cls-lay.jpeg)
 
 ------------------------------------------------------------------------
 
