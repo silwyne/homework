@@ -104,7 +104,7 @@
 > **تصویر پیشنهادی:** [مقایسه‌ی تصویری Classification، Detection و
 > Segmentation](https://www.google.com/search?tbm=isch&q=image+classification+object+detection+semantic+segmentation+comparison)
 
-![image+classification+object+detection+semantic+segmentation+comparison](https://www.researchgate.net/publication/380882646/figure/fig3/AS:11431281247314004@1716725927624/Differences-between-classification-object-detection-semantic-segmentation-and-instance.jpg)
+![image+classification+object+detection+semantic+segmentation+comparison](https://media.licdn.com/dms/image/v2/C5112AQGoz_7cZ7ttvw/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1583992926701?e=2147483647&v=beta&t=_buTEt2Bjno5ETIFI-CE_TDZfndOExoLVAEugWwG7x4)
 
 
 ------------------------------------------------------------------------
