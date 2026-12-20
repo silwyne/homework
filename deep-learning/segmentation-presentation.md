@@ -51,7 +51,7 @@
 > **تصویر پیشنهادی:** [نمونه‌ای از تصویر ورودی و خروجی
 > قطعه‌بندی](https://commons.wikimedia.org/wiki/Category:Image_segmentation)
 
-![توضیح عکس](https://media.geeksforgeeks.org/wp-content/uploads/20250822165608750974/panoptic-segmentation.webp)
+![Image_segmentation](https://media.geeksforgeeks.org/wp-content/uploads/20250822165608750974/panoptic-segmentation.webp)
 
 ## چرا Segmentation مهم است؟
 
@@ -104,6 +104,9 @@
 > **تصویر پیشنهادی:** [مقایسه‌ی تصویری Classification، Detection و
 > Segmentation](https://www.google.com/search?tbm=isch&q=image+classification+object+detection+semantic+segmentation+comparison)
 
+![image+classification+object+detection+semantic+segmentation+comparison](https://www.researchgate.net/publication/380882646/figure/fig3/AS:11431281247314004@1716725927624/Differences-between-classification-object-detection-semantic-segmentation-and-instance.jpg)
+
+
 ------------------------------------------------------------------------
 
 # 3. دو نوع اصلی Segmentation
@@ -144,6 +147,8 @@
 > **تصویر پیشنهادی:** [مقایسه‌ی Semantic و Instance
 > Segmentation](https://www.google.com/search?tbm=isch&q=semantic+segmentation+vs+instance+segmentation+visual+example)
 
+![semantic+segmentation+vs+instance+segmentation+visual+example](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwLD0VbPVPbaUIsymMzeQsxZr1Fvv1vhJSOKol2sm9Wg&s=10)
+
 ------------------------------------------------------------------------
 
 # 4. U-Net چیست؟
@@ -172,6 +177,8 @@ U-Net دو مسیر اصلی دارد:
 > **تصویر معماری:** [مقاله‌ی اصلی U-Net و شکل معماری
 > آن](https://arxiv.org/abs/1505.04597)\
 > در مقاله، شکل معماری U-Net را می‌توان در صفحه‌ی اول مشاهده کرد.
+
+![U-Net Architecture](https://assets.insightmediagroup.io/media/wp-content/uploads/2022/11/1XeUglwXyh7967mlMOF20Zw.png)
 
 ------------------------------------------------------------------------
 
@@ -363,6 +370,8 @@ Truth Masks) نیاز داریم.
 > **تصویر معماری:** [مقاله‌ی اصلی Mask
 > R-CNN](https://arxiv.org/abs/1703.06870)\
 > شکل معماری و توضیحات شاخه‌های مختلف در مقاله آمده‌اند.
+
+![Mask R-CNN Architecture](https://www.researchgate.net/publication/347267552/figure/fig1/AS:1001496221081601@1615786714108/The-Structure-diagram-of-Mask-RCNN-algorithm.png)
 
 ------------------------------------------------------------------------
 
