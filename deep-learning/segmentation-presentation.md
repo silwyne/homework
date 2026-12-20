@@ -51,6 +51,8 @@
 > **تصویر پیشنهادی:** [نمونه‌ای از تصویر ورودی و خروجی
 > قطعه‌بندی](https://commons.wikimedia.org/wiki/Category:Image_segmentation)
 
+![توضیح عکس](https://media.geeksforgeeks.org/wp-content/uploads/20250822165608750974/panoptic-segmentation.webp)
+
 ## چرا Segmentation مهم است؟
 
 در بعضی مسائل، دانستن محل تقریبی یک شیء کافی نیست. برای مثال:
