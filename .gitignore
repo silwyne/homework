@@ -1,1 +1,8 @@
 __pycache__/
+
+# ignoring latex temporary files
+*.log
+*.out
+*.gz
+*.toc
+*.aux
