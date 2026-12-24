@@ -1,4 +1,5 @@
 __pycache__/
+venv 
 
 # ignoring latex temporary files
 *.log
