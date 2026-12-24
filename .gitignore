@@ -7,3 +7,6 @@ venv
 *.gz
 *.toc
 *.aux
+
+# Datasets
+hidden-datasets
